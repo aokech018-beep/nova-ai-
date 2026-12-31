@@ -1,1 +1,75 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #07111f;
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 25px;
+      color: #55c8ff;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    main {
+      padding: 65px 20px;
+    }
+    h1 {
+      font-size: 42px;
+    }
+    p {
+      color: #b8c7d9;
+      font-size: 17px;
+    }
+    button {
+      background: #168cff;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      border-radius: 10px;
+      font-size: 17px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    #chat {
+      display: none;
+      margin: 30px auto;
+      max-width: 500px;
+    }
+    input {
+      padding: 14px;
+      width: 65%;
+      border-radius: 8px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <header>NOVA AI 💙</header>
+  <main>
+    <h1>Intelligence without boundaries.</h1>
+    <p>Born in Kenya. Built for the world.</p>
+    <button onclick="openChat()">Start a conversation</button>
+
+    <div id="chat">
+      <h2>Welcome to NOVA AI</h2>
+      <p>Your AI journey starts here.</p>
+      <input type="text" placeholder="Coming soon...">
+    </div>
+  </main>
+  <script>
+    function openChat() {
+      document.getElementById("chat").style.display = "block";
+    }
+  </script>
+</body>
+</html>
